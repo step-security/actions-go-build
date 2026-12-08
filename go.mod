@@ -1,8 +1,11 @@
 module github.com/step-security/actions-go-build
 
 go 1.25.0
+<<<<<<< 0e5a613b228a34a23fc8336ef301e70c7871faed
 
 toolchain go1.25.12
+=======
+>>>>>>> 5976e3ab4e9abc16bc4a53da2656367d13cbeb7f
 
 require (
 	github.com/google/go-cmp v0.7.0
@@ -13,7 +16,11 @@ require (
 	github.com/sethvargo/go-envconfig v1.3.0
 	github.com/sethvargo/go-githubactions v1.3.1
 	golang.org/x/mod v0.29.0
+<<<<<<< 0e5a613b228a34a23fc8336ef301e70c7871faed
 	golang.org/x/term v0.44.0
+=======
+	golang.org/x/term v0.43.0
+>>>>>>> 5976e3ab4e9abc16bc4a53da2656367d13cbeb7f
 )
 
 require (
@@ -53,9 +60,16 @@ require (
 	github.com/skeema/knownhosts v1.3.1 // indirect
 	github.com/spf13/cast v1.3.1 // indirect
 	github.com/xanzy/ssh-agent v0.3.3 // indirect
+<<<<<<< 0e5a613b228a34a23fc8336ef301e70c7871faed
 	golang.org/x/crypto v0.53.0 // indirect
 	golang.org/x/net v0.56.0 // indirect
 	golang.org/x/sync v0.10.0 // indirect
 	golang.org/x/sys v0.46.0 // indirect
+=======
+	golang.org/x/crypto v0.52.0 // indirect
+	golang.org/x/net v0.54.0 // indirect
+	golang.org/x/sync v0.10.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
+>>>>>>> 5976e3ab4e9abc16bc4a53da2656367d13cbeb7f
 	gopkg.in/warnings.v0 v0.1.2 // indirect
 )

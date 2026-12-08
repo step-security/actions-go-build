@@ -5,8 +5,8 @@
   "action_type": "composite",
   "upstream": {
     "repository": "hashicorp/actions-go-build",
-    "synced_tag": "v1.1.2",
-    "synced_commit": "dd7ca5a30c402c933e1fe61e0ff7165e5c4ee9e4",
+    "synced_tag": "v1.1.3",
+    "synced_commit": "3f078f63a57c91c3e07285183d22e47869fe0dce",
     "archived": false
   }
 }

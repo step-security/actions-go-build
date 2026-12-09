@@ -2,6 +2,8 @@ module github.com/step-security/actions-go-build
 
 go 1.25.0
 
+toolchain go1.25.12
+
 require (
 	github.com/google/go-cmp v0.7.0
 	github.com/hashicorp/composite-action-framework-go v0.1.0
